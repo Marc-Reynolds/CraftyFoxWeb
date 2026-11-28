@@ -79,7 +79,13 @@ section { padding-block: 5rem; }
 .nav-container { min-height: var(--header-height); display: flex; align-items: center; gap: 2rem; justify-content: space-between; }
 .logo { display: inline-flex; align-items: center; gap: 0.7rem; flex-shrink: 0; color: var(--color-primary-dark); }
 .logo:hover { text-decoration: none; }
-.logo-image { width: 48px; height: 48px; object-fit: contain; }
+.logo-image {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  /* The square icon crop includes traces of the lettering above and below the fox. */
+  clip-path: polygon(0 5%, 46% 5%, 50% 0.5%, 54% 5%, 100% 5%, 100% 91%, 60% 94%, 50% 100%, 40% 94%, 0 91%);
+}
 .logo-text { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; line-height: 1.05; }
 .logo-text span { display: block; margin-top: 0.3rem; font-family: var(--font-body); font-size: 0.65rem; font-weight: 600; letter-spacing: 0.17em; text-transform: uppercase; }
 .nav-menu { display: flex; align-items: center; gap: 1.5rem; }
